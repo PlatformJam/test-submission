@@ -5,28 +5,28 @@ jam = "Spring 2026"
 
 # Basic project info.
 [project]
-name = "LearnGraph"
+name = "Test Project"
 
 # A short, catchy description of your project. This should be no more than
 # a sentence or two, and is meant to quickly convey the essence of your
 # project to potential users.
-tagline = "Interactive graph theory education platform"
+tagline = "A cool test project that shows Platform Jam works"
 
 
 # A longer description of your project. This is a good place to talk about
 # the motivation for your project, the problem you're trying to solve, and
 # the key features of your solution.
-description = "A web platform for learning graph theory through visual lessons, quizzes, and interactive exercises."
+description = "A web platform for learning nuclear engineering and dairy farming."
 
 # The git repository containing this platformjam.toml at its root.
-repository = "https://github.com/PlatformJam/example-submission"
+repository = "https://github.com/PlatformJam/test-submission"
 
 # Optional logo URL. If not specified, a default placeholder logo will be used.
-logo = "https://github.com/acme/learngraph/raw/main/logo_fullres.png"
+logo = "https://github.com/acme/test/raw/main/logo_fullres.png"
 
 # Optional favicon URL. If not specified, the favicon will be derived
 # from a downscaled version of the logo.
-favicon = "https://github.com/acme/learngraph/raw/main/favicon.png"
+favicon = "https://github.com/acme/test/raw/main/favicon.png"
 
 # SPDX license identifier, or "proprietary" if you don't want to specify a license
 license = "MIT OR Apache-2.0"
@@ -36,7 +36,7 @@ license = "MIT OR Apache-2.0"
 # when displaying the link keys, so you can use them to create more
 # human-friendly link names (e.g. "live_demo" will be displayed as "Live demo").
 [links]
-live_demo = "https://learngraph.example.com"
+live_demo = "https://test.example.com"
 demo_video = "https://youtube.com/watch?v=..."
 slides = "https://example.com/slides.pdf"
 
